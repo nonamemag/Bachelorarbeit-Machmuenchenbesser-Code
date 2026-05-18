@@ -1,0 +1,48 @@
+[
+    {
+        "service_request_id":"76896-2026",
+        "title":"#76896-2026 Leuchte ausgefallen",
+        "requested_datetime":"2026-03-31T06:13:26+02:00",
+        "updated_datetime":"2026-03-31T06:40:01+02:00",
+        "status":"open",
+        "description":"Leuchte 21 in der Sankt-Michael-Straße ist aus.",
+        "lat":48.1216714508,
+        "long":11.6318300997,
+        "address_string":"81671 München, Sankt-Michael-Straße 85",
+        "address":"81671 München, Sankt-Michael-Straße 85",
+        "zipcode":"81671",
+        "service_name":"Leuchte ausgefallen",
+        "service_code":"24.17",
+        "status_notes":"<p>Vielen Dank für Ihre Meldung. Wir werden dieser schnellstmöglich nachgehen und die notwendigen Maßnahmen veranlassen. Sobald der Schaden behoben ist, erhalten Sie wieder eine Nachricht von uns.<\/p>",
+        "extended_attributes":{
+            "markaspot":{
+                "nid":"77346",
+                "category_hex":"#8b0000",
+                "category_icon":"fa-lightbulb-o",
+                "status_descriptive_name":"In Bearbeitung",
+                "status_hex":"#FFA500",
+                "status_notes":[
+                    {
+                        "status_note":"Das Anliegen wurde erstellt.",
+                        "status":"open",
+                        "updated_datetime":"2026-03-31T06:13:26+02:00",
+                        "status_descriptive_name":"Offen",
+                        "status_hex":"#FF0000",
+                        "status_icon":"i-lucide-circle-dot"
+                    },
+                    {
+                        "status_note":"<p>Vielen Dank für Ihre Meldung. Wir werden dieser schnellstmöglich nachgehen und die notwendigen Maßnahmen veranlassen. Sobald der Schaden behoben ist, erhalten Sie wieder eine Nachricht von uns.<\/p>",
+                        "status":"open",
+                        "updated_datetime":"2026-03-31T06:28:29+02:00",
+                        "status_descriptive_name":"In Bearbeitung",
+                        "status_hex":"#FFA500",
+                        "status_icon":"fa-hourglass-o"
+                    }
+                ],
+                "published":true,
+                "editable":false
+            }
+        },
+        "media_url":null
+    }
+]

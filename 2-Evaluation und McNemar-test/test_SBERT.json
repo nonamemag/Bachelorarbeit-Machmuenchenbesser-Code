@@ -1,0 +1,870 @@
+[
+    {
+        "text":"Einkaufswagen in Grünstreifen",
+        "service_name":"Grünstreifen verschmutzt"
+    },
+    {
+        "text":"Ü be der Leonrodstraße ist eine Leuchte ausgefallen. Sie ist ca. bei Hausnummer 47, nahe der Bushaltestelle Albrechtstr.",
+        "service_name":"Leuchte ausgefallen"
+    },
+    {
+        "text":"Abbruchmaterial im Grünstreifen gegenüber Heßstraße 2 entsorgt",
+        "service_name":"Grünstreifen verschmutzt"
+    },
+    {
+        "text":"Die Lampe von der Straßenlaterne ist seit ein paar Tagen kaputt.",
+        "service_name":"Leuchte ausgefallen"
+    },
+    {
+        "text":"Leuchte defekt",
+        "service_name":"Leuchte ausgefallen"
+    },
+    {
+        "text":"In dieser Unterführung sind viele Leuchstoffröhren aus. Geschätzt ca. 20 bis 30 Stück.",
+        "service_name":"Leuchte ausgefallen"
+    },
+    {
+        "text":"Leuchte ausgefallen",
+        "service_name":"Leuchte ausgefallen"
+    },
+    {
+        "text":"Hunde Scheiße auf dem Grünstreifen!",
+        "service_name":"Grünstreifen verschmutzt"
+    },
+    {
+        "text":"Die Straßenlaterne leuchtet nicht mehr.",
+        "service_name":"Leuchte ausgefallen"
+    },
+    {
+        "text":"In der Sachranger Straße, ca. Höhe Nr 31, ist die Lampe mit Mastnummer 12 ausgefallen",
+        "service_name":"Leuchte ausgefallen"
+    },
+    {
+        "text":"Ein Leuchtkörper au",
+        "service_name":"Leuchte ausgefallen"
+    },
+    {
+        "text":"bei der Kleingartenanlage li gut seit Wochen eine verschmutzte Schaumstoffmatratze.",
+        "service_name":"Grünstreifen verschmutzt"
+    },
+    {
+        "text":"Sandkasten stark verschmutzt (teilweise sogar ganze Zigaretten - gefährlich für Kleinkinder) wiese und Parkour Bereiche auch stark verschmutzt.",
+        "service_name":"Spielplatz verschmutzt"
+    },
+    {
+        "text":"In der Fußgänger\/Radunterführung sind ein paar Lampen ausgefallen",
+        "service_name":"Leuchte ausgefallen"
+    },
+    {
+        "text":"Vor Hausnr. 54\/56, vor kurzem noch geflackert, nun Totalausfall der Straßenlaterne.",
+        "service_name":"Leuchte ausgefallen"
+    },
+    {
+        "text":"Es gibt in diesem Areal erheblich zu wenige Mülleimer! Sitzgelegenheiten haben keonen Eimer! Folge: Personen werfen den Müll hinter sich, die bestehenden Eimer sind immerzu überfüllt!",
+        "service_name":"Mülleimer überfüllt"
+    },
+    {
+        "text":"Auf dem Schirmerweg sind mehrere Straßenlampen schon seit längerem defekt.",
+        "service_name":"Leuchte ausgefallen"
+    },
+    {
+        "text":"Seit Monaten fehlen an diesem Lichtmasten, im Mittelstreifen die beide kompletten Lampen, inklusive der Leuchtmittel.",
+        "service_name":"Leuchte beschädigt"
+    },
+    {
+        "text":"Eine Treppenstufe bei der Rutsche ist durchgebrochen",
+        "service_name":"Spielplatz beschädigt"
+    },
+    {
+        "text":"Roller liegt im Hang im Park gegenüber der Schrebergärten",
+        "service_name":"Park verschmutzt"
+    },
+    {
+        "text":"Liebes Stadtreinigungsteam, leider gleichen die Grünanlagen der Colmdorfstraße sowie die Spielplätze einem Aschenbecher. Es werden in die Sandkästen sowie die Grünstreifen massig Zigarettenabfall geworfen. Da hier kleine Kinder spielen ein großes Problem. Ich schaffe das Aufsammeln nicht mehr.",
+        "service_name":"Park verschmutzt"
+    },
+    {
+        "text":"Auenstr. 100 Parkbank und Mülleimer, quillt seit Wochen über, wird von Krähen und Menschen in die Grünanlage verteilt, dieser Standort muss mind 2x wöchentlich geleert werden!",
+        "service_name":"Mülleimer überfüllt"
+    },
+    {
+        "text":"Sehr geehrte Damen und Herren, die Johanneskirchner Str. zwischen Fürkhofstr. und Ringofenweg ist seit Jahren verschmutzt. In diesem Bereich befindet sich die Städtische Helen-Keller Realschule. Im Gebüsch liegt Müll aller Art. Wenn Sie dafür zuständig sind, bitte organisieren Sie für diese Straße Reinigungstag. Die Bewohner bedanken sich bei Ihnen. Mit freundlichen Grüßen",
+        "service_name":"Grünstreifen verschmutzt"
+    },
+    {
+        "text":"Strahler defekt",
+        "service_name":"Leuchte ausgefallen"
+    },
+    {
+        "text":"Die Straßenleuchte funktioniert nich mehr.",
+        "service_name":"Leuchte ausgefallen"
+    },
+    {
+        "text":"Glasscherben auf dervSpielfläche, Essensreste und Müll am Ran, überwueiiender Abfalleimer",
+        "service_name":"Spielplatz verschmutzt"
+    },
+    {
+        "text":"Grünstreifen mit Wintersplitt übersäht, kaum mehr Rasen vorhaden. Gehweg\/Radweg ebenfalls mit Split übersäht. Keine Reinigung seit Wochen.",
+        "service_name":"Grünstreifen verschmutzt"
+    },
+    {
+        "text":"Junkies und Obdachlose die im Friedhof Campen, und hinscheißen. Extremer Drogenkonsum und viele spritzen überall. Seit Anfang des Jahres unaushalbar und täglich schlimmer",
+        "service_name":"Park verschmutzt"
+    },
+    {
+        "text":"Liebes Team des Baureferats, leider ist die Richard-Strauss-Straße zwischen der Mühlbaurstr. und der Prinzregentenstr., seit einigen Monaten voller Müll. Der Grund für die übermäßige Menge an Müll sind die oft überfüllten Mülleimer an der U-Böhmerwaldplatz (Mühlbaurstraße) und Bus-Zaubzerstr.",
+        "service_name":"Geh- und Radweg verschmutzt"
+    },
+    {
+        "text":"Mülleimer in Grünanlage überfüllt",
+        "service_name":"Mülleimer überfüllt"
+    },
+    {
+        "text":"Der Gehweg zwischen Ramsauerstr. 3 entlang der Boschetsriederstraße bis hin zur Bushaltestelle Machtlfingerstraße ist durchgängig mit Müll extrem verschmutzt.",
+        "service_name":"Geh- und Radweg verschmutzt"
+    },
+    {
+        "text":"Leuchte ist ausgefallen",
+        "service_name":"Leuchte ausgefallen"
+    },
+    {
+        "text":"Bei der Erstellung der Doppelhaushälfte wurde offensichtlich durch einen Bagger die Leuchte abgerissen",
+        "service_name":"Leuchte beschädigt"
+    },
+    {
+        "text":"Leuchte an der Zieblandstr.\/Luisenstraße ausgefallen.",
+        "service_name":"Leuchte ausgefallen"
+    },
+    {
+        "text":"Hängeleuchte Höhe Eingang Ubahnstation \"Fraunhoferstr.\" komplett dunkel",
+        "service_name":"Leuchte ausgefallen"
+    },
+    {
+        "text":"Seit Baustelleneinrichtung a.d. Wotanstraße (Teilstück Romanplatz zur Abzweigung Gaßnerstraße) wurde die ursprüngliche Straßenbeleuchtung durch mobile Beleuchtung ersetzt. Diese ist viel zu hoch, Geh- und Radweg dadurch abends nahezu unbeleuchtet. Es ist viel zu dunkel. Bitte nachbessern!",
+        "service_name":"Leuchte ausgefallen"
+    },
+    {
+        "text":"Wenige Wege sind bereits vom Streusplitt vom Winter gereinigt worden. Die meisten Wege jedoch sind a, mit Splitt \"verschmutzt\" und b, an den Rändern teilweise mit Erde bedeckt und angehäuft. Vielleicht wäre es möglich, die Situation zu verbessern. Danke",
+        "service_name":"Geh- und Radweg verschmutzt"
+    },
+    {
+        "text":"<p>Belgradstr. - Karl-Theodor-Str.<\/p><p>Grünflächen so voller Laub, dass es bereits eine feste Schicht ist, unter der nichts mehr wachsen kann.<\/p>",
+        "service_name":"Grünstreifen verschmutzt"
+    },
+    {
+        "text":"Lampe komplett ausgefallen",
+        "service_name":"Leuchte ausgefallen"
+    },
+    {
+        "text":"Alle Grünflächen an der Münchner Freiheit - hinter den Sitzplätzen liegt Sperrmüll, Dreck, alter Stuhl, Karton etc Bitte sofort entfernen lassen - RATTEN!! Warum wird dort nicht öfters gereinigt? Es ist doch bekannt, dass dort extrem viel weggeworfen wird. Wo ist da eigentlich das Ordnungsamt? Danke",
+        "service_name":"Grünstreifen verschmutzt"
+    },
+    {
+        "text":"Leuchtmittel ausgebrannt. Olympiapark Bei Brücke über GEorg-Brauchle-Ring. Mast 8",
+        "service_name":"Leuchte ausgefallen"
+    },
+    {
+        "text":"Die Laterne ist defekt",
+        "service_name":"Leuchte ausgefallen"
+    },
+    {
+        "text":"Ludwigsfelder Str. - Mastnummer 55 - NAV ausgefallen",
+        "service_name":"Leuchte ausgefallen"
+    },
+    {
+        "text":"Auf dem Sand des Bolzplatzes sind viele Glasscherben verteilt. Hier müssen mehrere Flaschen zerschlagen worden sein. Es lässt sich nicht leicht einsammeln, da es dafür viel zu viel ist.",
+        "service_name":"Spielplatz verschmutzt"
+    },
+    {
+        "text":"Überfüllter Mülleimer und dadurch Müll am Eingang zur U-Bahn am Boden",
+        "service_name":"Mülleimer überfüllt"
+    },
+    {
+        "text":"Leuchtmittel defekt",
+        "service_name":"Leuchte beschädigt"
+    },
+    {
+        "text":"licht aus",
+        "service_name":"Leuchte ausgefallen"
+    },
+    {
+        "text":"an der Gedenkstätte für die Opfer des Anschlags der Verdi-Demo liegen sehr viele vertrocknete Blumen... bitte entsorgen",
+        "service_name":"Geh- und Radweg verschmutzt"
+    },
+    {
+        "text":"Leuchte Nr. 4 von Osten kommend auf Marienklausensteg defekt",
+        "service_name":"Leuchte ausgefallen"
+    },
+    {
+        "text":"Temporäres Straßenschild steht seit mittlerweile fast 2 Jahren ungenutzt auf dem Gehweg. Wird immer mal wieder verschoben\/umgekippt\/woanders hingezogen und ist eigentlich konstant eine Stolperfalle. Bitte endlich entfernen, die städtische Baustelle, für die es da war, existiert seit 2 Jahren nicht",
+        "service_name":"Geh- und Radweg verschmutzt"
+    },
+    {
+        "text":"Meldung über Rein und Sauber von gestern: Blutenburgstr. bis Marsstr. im Park Grünstreifen sind alle \"verlottert\" und dreckig, überall liegt Müll herum und die Mülleimer bräuchten dringends Deckel, da sie von den Vögeln geleert werden.",
+        "service_name":"Park verschmutzt"
+    },
+    {
+        "text":"Kabel hängt vom Masten",
+        "service_name":"Leuchte beschädigt"
+    },
+    {
+        "text":"Mast ist geknickt",
+        "service_name":"Leuchte beschädigt"
+    },
+    {
+        "text":"Lampe wurde vom Schneeräumdienst im Februar angefahren. Lampenschirm abgebrochen, Mast schief",
+        "service_name":"Leuchte beschädigt"
+    },
+    {
+        "text":"Laternenmast schief und ohne Lampe, bitte erneuern",
+        "service_name":"Leuchte ausgefallen"
+    },
+    {
+        "text":"An der gesamten Straße Grünstreifen beidseitig sehr verdreckt.",
+        "service_name":"Grünstreifen verschmutzt"
+    },
+    {
+        "text":"Mehrere Beleuchtungen defekt",
+        "service_name":"Leuchte ausgefallen"
+    },
+    {
+        "text":"Guten Tag, ich möchte eine Kaputte Straßenlaterne melden die kaum mehr Leuchtet, ich muss sie aber warnen das der Schaden von Wespen oder Hornissen verursacht wurde, die an der Laterne ein Nest gebaut haben. Also bitte Lassen sie gleich entsprechendes Personal anrücken. Vielen Dank",
+        "service_name":"Leuchte ausgefallen"
+    },
+    {
+        "text":"Leuchte Nr.5 direkt neben der Brücke ausgefallen.",
+        "service_name":"Leuchte ausgefallen"
+    },
+    {
+        "text":"Auf dem Spielplatz im Park ist derBagger kaputt. Die Lagerung vom Hebel ist defekt",
+        "service_name":"Spielplatz beschädigt"
+    },
+    {
+        "text":"Müllereimer ist voll und verteilt sich.",
+        "service_name":"Mülleimer überfüllt"
+    },
+    {
+        "text":"Brudermühlstr 46 eine Lampe defekt",
+        "service_name":"Leuchte ausgefallen"
+    },
+    {
+        "text":"Kein Mast, Lampen hängen an Seilen. Zwei Lampen defekt. Höhe HsNr 18 und 20",
+        "service_name":"Leuchte ausgefallen"
+    },
+    {
+        "text":"Die Straßenbeleuchtung (aufgehängt zw. Gebäuden über die Straße) auf Höhe der Baaderstraße 63 leuchtet nicht.",
+        "service_name":"Leuchte ausgefallen"
+    },
+    {
+        "text":"Im viel genutzten Skatepark auf der Theresienwiese fällt die kleine Beton-Pipe total auseinander. Dadurch ist sie nicht mehr nutzbar und gefährlich für die Nutzer der Anlage.",
+        "service_name":"Spielplatz beschädigt"
+    },
+    {
+        "text":"Höhe Meindlstr. 6 ist die Leuchte in der Mitte von der Fahrbahn ausgefallen",
+        "service_name":"Leuchte ausgefallen"
+    },
+    {
+        "text":"Die Straßenleuchte funktioniert einfach nicht.",
+        "service_name":"Leuchte ausgefallen"
+    },
+    {
+        "text":"Leuchtmittel wurde kürzlich repariert\/ersetzt, ist aber schon wieder defekt",
+        "service_name":"Leuchte ausgefallen"
+    },
+    {
+        "text":"Der Skatepark am Karl-Marx-Ring ist komplett verschmutzt und voller Glasscherben. Des Weiteren ist der ganze Boden stark beansprucht von Resten des Silvesterfeuerwerks – und das Monate später. Wie sollen unsere Kinder dort so Sport betreiben?",
+        "service_name":"Spielplatz verschmutzt"
+    },
+    {
+        "text":"in der Wilhelm-Hale Strasse Höhe 44 a sind die Lampen Nummer 16 und 18 und 20 ausgefallen. Montag 03.03.2025 3:30 Uhr",
+        "service_name":"Leuchte ausgefallen"
+    },
+    {
+        "text":"Hier hat jemand eine ganze Tüte Semmeln und Brezen einfach in den Riemer See geworfen an der Brücke Nordufer.",
+        "service_name":"Park verschmutzt"
+    },
+    {
+        "text":"Griff an der Wippe wackelt. Schrauben locker. Zudem ist der Spieltraum schon seit Monaten kaputt (fehlende Rutsche) und ist gar nicht mehr begehbar.",
+        "service_name":"Spielplatz beschädigt"
+    },
+    {
+        "text":"Auf dem Grünstreifen liegen noch einige alte Christbäume",
+        "service_name":"Grünstreifen verschmutzt"
+    },
+    {
+        "text":"Am Gehweg neben der Saarstr. ist eine Leuchte ausgefallen.",
+        "service_name":"Leuchte ausgefallen"
+    },
+    {
+        "text":"Leuchte 8 ausgefallen",
+        "service_name":"Leuchte ausgefallen"
+    },
+    {
+        "text":"Abdeckung der Leuchte nicht geschlossen. Lichtmast direkt gegenüber vom Anwesen Josef-Frankl-Str. 31a.",
+        "service_name":"Leuchte beschädigt"
+    },
+    {
+        "text":"Am Waldrand im Riemer Park beim Kleingarten Verein wurde ein Gerät mit viel Baumschnitt abgelegt",
+        "service_name":"Park verschmutzt"
+    },
+    {
+        "text":"Überfüllt und Müll daneben.",
+        "service_name":"Mülleimer überfüllt"
+    },
+    {
+        "text":"Im Park vom Valley-Spielplatz ist bei den Sitzbänken am „Spiel- und Bildungszentrum Sendling“ gegenüber der Danklstr. 33 eine herrenlose Motorhaube abgelegt worden.",
+        "service_name":"Park verschmutzt"
+    },
+    {
+        "text":"Beide Mülleimer quellen über. Wurden diese Woche nicht geleert.",
+        "service_name":"Mülleimer überfüllt"
+    },
+    {
+        "text":"Am Hohenzollernplatz ist eine Leuchte ausgefallen.",
+        "service_name":"Leuchte ausgefallen"
+    },
+    {
+        "text":"Lampe seit längerem ausgefallen",
+        "service_name":"Leuchte ausgefallen"
+    },
+    {
+        "text":"Müsste wahrscheinlich die Mastnummer 11 sein, wenn ich mich jetzt nicht mit dem Aufkleber vertan habe. Schon seit längerer Zeit hat jene Laterne bei Benutzung geflackert, mittlerweile ist er schon seit ein paar Wochen ganz aus. (Hatte gedacht vielleicht kümmert sich ja jemand schon drum).",
+        "service_name":"Leuchte ausgefallen"
+    },
+    {
+        "text":"Guten Tag, Gegenüber von Eleonore-Romberg-str.20 81379 München, wurden mehrere volle Müllsäcke abgestellt und Mülleimer neben der Parkbank ist voll. Hier spielen Kinder ... Vielen Dank.",
+        "service_name":"Mülleimer überfüllt"
+    },
+    {
+        "text":"Die Leuchte 18 ist aus.",
+        "service_name":"Leuchte ausgefallen"
+    },
+    {
+        "text":"Daiserstraße und wackersberger str stark verschmutzt",
+        "service_name":"Geh- und Radweg verschmutzt"
+    },
+    {
+        "text":"Die Leuchte wurde angefahren und liegt daher neben der Straße.",
+        "service_name":"Leuchte beschädigt"
+    },
+    {
+        "text":"Leuchtmittel defekt, leuchtet nur dunkelrosa",
+        "service_name":"Leuchte ausgefallen"
+    },
+    {
+        "text":"Auf Höhe der Dachauer Str 265 ( kurz vor der Tramhaltestelle Olympiapark West, wenn man von Moosach kommt, rechts im Gebüsch) hat sich eine kleine Müllhalde angesammelt: mehrere große Säcke, teils aufgerissen, Müll der sich schon außen rum ausbreitet.",
+        "service_name":"Grünstreifen verschmutzt"
+    },
+    {
+        "text":"Es liegen lauter zerfetze Wahlplakate, Müll und sogar große Plastikkisten auf der Wiese und unter den angrenzenden Bäumen. Der Mülleimer des Spielplatzes wurde abgerissen. Es wurde offensichtlich randaliert.",
+        "service_name":"Spielplatz verschmutzt"
+    },
+    {
+        "text":"<p>Die Sportanlage Quiddestr.121-Adenauerring ist stark verschmutzt. Sämtliche Mülleimer sind voll und werden nur selten geleert. Naben den Mülleimern liegt teilwise Sperrmüll.<\/p>",
+        "service_name":"Park verschmutzt"
+    },
+    {
+        "text":"Teil1: Bitte die (alle!) Grünflächen entlang gesamter Nußbaumstr von Abfall und Zigarettenkippen säubern. Geht nur mit Müllgreifern! Die gesamten Grünflächen mit Bäumen in der genannten Straße sind seit längerem betroffen. Ich habe bereits ähnliche Meldungen seit längerem gemacht, Dankeschön!",
+        "service_name":"Grünstreifen verschmutzt"
+    },
+    {
+        "text":"Die einzelne Laterne ist ausgefallen",
+        "service_name":"Leuchte ausgefallen"
+    },
+    {
+        "text":"Kein Licht Beidseitig Kreuzungsbereich",
+        "service_name":"Leuchte ausgefallen"
+    },
+    {
+        "text":"Unter dem Mittleren Ring an der Brücke über die Pilgersheimerstrasse ist eine Leuchtstofflampe defekt (vor der Bushaltestelle Linie 52 Richtung Tierpark)",
+        "service_name":"Leuchte ausgefallen"
+    },
+    {
+        "text":"Von der Senftenauerstrasse, einbiegen in Silberdistelstraße Richtung Pasing-Fußweg. Am Parkplatz der Schrebergärten Blumenau liegen hinter dem Holzzaun im Gebüsch viele Autoreifen. Man kommt rein, diese bitte wegbringen. Hab das schon mal gemeldet!",
+        "service_name":"Grünstreifen verschmutzt"
+    },
+    {
+        "text":"Die Leuchte funktioniert nicht mehr und es ist dunkel.",
+        "service_name":"Leuchte ausgefallen"
+    },
+    {
+        "text":"Die Grünanlage entlang der Freischützstr. zwischen Preziosastr. und Silvanastr. ist übersät mit weggeworfenen Verpackungen und Hundetüten.",
+        "service_name":"Park verschmutzt"
+    },
+    {
+        "text":"Laterne defekt",
+        "service_name":"Leuchte ausgefallen"
+    },
+    {
+        "text":"Vor dem Eingang des Kinderspielplatzes am Eichendorffplatz , 81369 München ist seid einiger Zeit ein total überfüllter Mülleimer . Kann man die Mülleimer, vor allem vor Spielplätzen nicht öfters kontrollieren ?",
+        "service_name":"Mülleimer überfüllt"
+    },
+    {
+        "text":"In der Mäleßkircherstr. ist die Beleuchtung an den Masten 5, 6 und 7 ausgefallen.",
+        "service_name":"Leuchte ausgefallen"
+    },
+    {
+        "text":"Glasscherben auf dem Radweg",
+        "service_name":"Geh- und Radweg verschmutzt"
+    },
+    {
+        "text":"Hängeleuchte komplett dunkel",
+        "service_name":"Leuchte ausgefallen"
+    },
+    {
+        "text":"Strassenlaterne idt ausgefallen",
+        "service_name":"Leuchte ausgefallen"
+    },
+    {
+        "text":"Laterne aus",
+        "service_name":"Leuchte ausgefallen"
+    },
+    {
+        "text":"Mehrere Reifen wurden im Wald entsorgt",
+        "service_name":"Park verschmutzt"
+    },
+    {
+        "text":"Der betroffene Mast 59 steht an der Silberdistelstr. im Bereich der Baumschule zwischen Hadern und Pasing, nicht an der Blumenauer-Str. Dort verläuft die Silberdistelstr. als Rad- Fußweg.",
+        "service_name":"Leuchte ausgefallen"
+    },
+    {
+        "text":"Leuchte Flackert",
+        "service_name":"Leuchte ausgefallen"
+    },
+    {
+        "text":"Die Leuchtkraft ist stark reduziert.",
+        "service_name":"Leuchte ausgefallen"
+    },
+    {
+        "text":"Meldung über Rein und Sauber von gestern: Hier stehen ca. 15 Tüten voller Splitt auf dem Grünstreifen",
+        "service_name":"Grünstreifen verschmutzt"
+    },
+    {
+        "text":"Beleuchtung ausgefallen",
+        "service_name":"Leuchte ausgefallen"
+    },
+    {
+        "text":"Alter Sessel liegt mitten auf der Rasenfläche.",
+        "service_name":"Grünstreifen verschmutzt"
+    },
+    {
+        "text":"Leuchte aus",
+        "service_name":"Leuchte ausgefallen"
+    },
+    {
+        "text":"Obige Straßenlaterne ist defekt.",
+        "service_name":"Leuchte ausgefallen"
+    },
+    {
+        "text":"Meldung von gestern: Hier stehen 2 Mülleimer, die voll sind und außenherum liegen volle Hundetüten.",
+        "service_name":"Park verschmutzt"
+    },
+    {
+        "text":"In der Plumserjochstrasse 2, 81825 München brennt die Laterne 1 heute wieder nicht. Sie scheint immer mal wieder Aussetzer zu haben.",
+        "service_name":"Leuchte ausgefallen"
+    },
+    {
+        "text":"Über der Boschetsrieder Straße ist eine Leuchte ausgefallen. Sie ist an der Kreuzung zur Aidenbachstraße.",
+        "service_name":"Leuchte ausgefallen"
+    },
+    {
+        "text":"Gegenüber von Helsinkistrasse 40 ist Mast 26 ausgefallen.",
+        "service_name":"Leuchte ausgefallen"
+    },
+    {
+        "text":"Bei den Eisstockschützen brennt nur noch eine Lampe und an einem Mast fehlt die Leuchte gänzlich.",
+        "service_name":"Leuchte ausgefallen"
+    },
+    {
+        "text":"Mitten in der Unterführung im östlichen Tunnel (Fußgänger) Lampe geht sekündlich an und aus.",
+        "service_name":"Leuchte beschädigt"
+    },
+    {
+        "text":"Gehweg zum Südbad extrem verschmutzt",
+        "service_name":"Geh- und Radweg verschmutzt"
+    },
+    {
+        "text":"Am neuen Spielplatz neben den Ameisenspielplatz in der Herbergstraße: Ein Seil ist an einem Holzbalken ausgerissen und hängt lose.",
+        "service_name":"Spielplatz beschädigt"
+    },
+    {
+        "text":"Hallo liebes Team der Stadt München, die Beleuchtung der Laterne direkt an der kleinen Kapelle Marienklausenbrücke, Aufgang zum Isarhochufer ist seit längerer Zeit defekt, bitte austauschen. Ist gefährlicher Ausfall da die Laterne direkt am Übergang der Stufen ausgefallen ist. Vielen Dank Prüfung!",
+        "service_name":"Leuchte ausgefallen"
+    },
+    {
+        "text":"Seit nunmehr 2 1\/2 Jahren ist die, auf dem im Anhang gesendete Straßenlaterne beschädigt \/defekt. Das hat zur Folge, dass der ganze Eingangsbereich der dort ansässigen Kita und deren Rückseit nicht beleuchtet sind.",
+        "service_name":"Leuchte ausgefallen"
+    },
+    {
+        "text":"Die Überspannung vor der HAUSNUMMER 35 (vor dem NKD) fällt aus.",
+        "service_name":"Leuchte ausgefallen"
+    },
+    {
+        "text":"Straßenbeleuchtung Gudrunstraße 9 ausgefallen",
+        "service_name":"Leuchte ausgefallen"
+    },
+    {
+        "text":"Der Flaschenzug am Spielplatz funktioniert nicht mehr. Er ist blockiert.",
+        "service_name":"Spielplatz beschädigt"
+    },
+    {
+        "text":"Am Ende der Rothwiesenstraße, wo sie hinter der Halle her geht liegen seit mittlerweile über einem Jahr Müllbeutel mit Grünabfällen drin. Die stästischen Mitarbeiter vom Grünamt übersehen es geflissentlich, statt einmal etwas zu unternehmen.",
+        "service_name":"Grünstreifen verschmutzt"
+    },
+    {
+        "text":"Gespannt Straßenlaterne an der Rüdigerstrasse Höhe Haus Nr. 1 defekt.",
+        "service_name":"Leuchte beschädigt"
+    },
+    {
+        "text":"Gesamte Gartenstraße Grünstreifen mit alten Blättern verschmutzt, teils kaum mehr Rasen vorhanden.",
+        "service_name":"Grünstreifen verschmutzt"
+    },
+    {
+        "text":"Mast umgeknickt",
+        "service_name":"Leuchte beschädigt"
+    },
+    {
+        "text":"Illegal abgestellte Fahrzeuge und dreckige Anlage. Viel Müll und gefaerliche Gegenstände auf dem Grünstreifen",
+        "service_name":"Grünstreifen verschmutzt"
+    },
+    {
+        "text":"Bitte reinigen lassen, idioten haben hier Styropor auf dem Seitengrün verteilt",
+        "service_name":"Grünstreifen verschmutzt"
+    },
+    {
+        "text":"Über der Von-der-Tann-Str. ist eine Leuchte ausgefallen. Sie ist bei Hausnummer 7.",
+        "service_name":"Leuchte ausgefallen"
+    },
+    {
+        "text":"An der Kreuzung Bayerbrunner Straße\/ Rupert-Mayer Straße ist eine Leuchte ausgefallen",
+        "service_name":"Leuchte ausgefallen"
+    },
+    {
+        "text":"Vor Hausnummer 8 Lampe ausgefallen",
+        "service_name":"Leuchte ausgefallen"
+    },
+    {
+        "text":"Strassenleuchte defekt",
+        "service_name":"Leuchte ausgefallen"
+    },
+    {
+        "text":"Viel Müll auf dem Grünstreifen, der dort Zeit Silvester liegt. Das kann nicht sein das seitdem nicht gereinigt wurde in einer Stadt wie München.... Zweite Meldung. MfG",
+        "service_name":"Grünstreifen verschmutzt"
+    },
+    {
+        "text":"Lampe startet kurz lila und geht dann aus.",
+        "service_name":"Leuchte ausgefallen"
+    },
+    {
+        "text":"Müll liegt auf den Spielplatz.",
+        "service_name":"Spielplatz verschmutzt"
+    },
+    {
+        "text":"Die Straßenlampe ist beschädigt bzw. gebogen (siehe Bilder). Vermutlich wurde diese von einem Lastwagen angefahren. Die Beleuchtung funktioniert immer noch.",
+        "service_name":"Leuchte beschädigt"
+    },
+    {
+        "text":"Straßenlaterne über der Ampel gegenüber Klinikeinfahrt seit mehreren Monaten defekt",
+        "service_name":"Leuchte ausgefallen"
+    },
+    {
+        "text":"München, Ludwig-Koch-Str. Leuchte Mast 4 ausgefallen.",
+        "service_name":"Leuchte ausgefallen"
+    },
+    {
+        "text":"Murnauer Str. Mast Nr 9",
+        "service_name":"Leuchte ausgefallen"
+    },
+    {
+        "text":"Hallo, ich hatte diese Lampe bereits vor 1-2 Wochen gemeldet, leider funktioniert diese immer noch nicht. Ich bitte um Reparatur, da es als Frau ziemlich unangenehm ist, im Dunkeln die Strasse entlang zu gehen. Vielen Dank.",
+        "service_name":"Leuchte ausgefallen"
+    },
+    {
+        "text":"Beleuchtung für Fußgänger und Autofahrer an der Kreuzung defekt",
+        "service_name":"Leuchte ausgefallen"
+    },
+    {
+        "text":"Extrem überfüllter Mülleimer an der Ecke Adam-Berg-Straße \/ Gleißner Straße. Voll mit Hundekotbeuteln, teilweise bereits daneben hingeworfen.",
+        "service_name":"Mülleimer überfüllt"
+    },
+    {
+        "text":"defekte Strassenlaternen (3 Stück) zwischen Grimmeisenstrasse 1 und 3, defekte Strassenlaterne (1 Stück) bei Trockenstädelweg 1",
+        "service_name":"Leuchte ausgefallen"
+    },
+    {
+        "text":"München, Lindwurmstr. 41 Hängeleuchte über der Fahrbahn stadteinwärts ausgefallen.",
+        "service_name":"Leuchte ausgefallen"
+    },
+    {
+        "text":"Wie immer, diese Straße ist seh schmutzige!!!",
+        "service_name":"Geh- und Radweg verschmutzt"
+    },
+    {
+        "text":"Spielplatz stark verschmutzt",
+        "service_name":"Spielplatz verschmutzt"
+    },
+    {
+        "text":"Straßenbeleuchtung ausgefallen",
+        "service_name":"Leuchte ausgefallen"
+    },
+    {
+        "text":"Das Karussell dreht sich nicht mehr",
+        "service_name":"Spielplatz beschädigt"
+    },
+    {
+        "text":"Laterne Kardinal-Wendel-Straße Ecke An der Kreuzbreite ist seit Wochen defekt. Bitte in Ordnung bringen. Wir sind in der dunklen Jahreszeit - gerade jetzt sind die Laternen wichtig.",
+        "service_name":"Leuchte ausgefallen"
+    },
+    {
+        "text":"Grünstreife gegenüber des Ambigons (Einkaufs und Ärztezentrum stark verschmutzt)",
+        "service_name":"Grünstreifen verschmutzt"
+    },
+    {
+        "text":"Laterne aus.",
+        "service_name":"Leuchte ausgefallen"
+    },
+    {
+        "text":"Straßenlaterne in Richtung Innenstadt \"blinkt\". Sie fällt aus, nach einigen Sekunden geht sie wieder an und fällt daraufhin erneut aus.",
+        "service_name":"Leuchte ausgefallen"
+    },
+    {
+        "text":"Gruenstreifen mit Matrazen und Autoreifen und Plastikteile verschmutzt",
+        "service_name":"Grünstreifen verschmutzt"
+    },
+    {
+        "text":"Die LED Lampe leuchtet noch, ist aber am Mast senkrecht nach unten geknickt. Evtl. ein Sturmschaden des benachbarten Baumes, der direkt neben dem Mast steht.",
+        "service_name":"Leuchte beschädigt"
+    },
+    {
+        "text":"Liebes Stadtreinigungsteam, in der Brudermühlstraße 42 und 24 sind in den Bäumen Plastiktüten gefangen. Die in der Brudermühlstraße 42 schon Jahre lang, diese verwitter schon, die in der Brudermühlstraße 24 ist erst vor paar Wochen hinzugekommen. Schaut hässlich aus. Fotos anbei. Danke",
+        "service_name":"Grünstreifen verschmutzt"
+    },
+    {
+        "text":"Überall ausnahmslos überall an dem Platz sind Glasscherben und diese seit Monaten. Diese werden weder aufgeräumt. Noch interessiert sich jemand dafür es wird immer schlimmer und die Kinder können sich jederzeit dran verletzen.",
+        "service_name":"Spielplatz verschmutzt"
+    },
+    {
+        "text":"Hier wurde Plastik Müll auf den Platz in die Büsche geworfen anstatt gegenüber in die Container. Diese sind auch wieder total überfüllt.",
+        "service_name":"Grünstreifen verschmutzt"
+    },
+    {
+        "text":"Die Lampe ist seit dem Neubau der Doppelhaushälfte ausgefallen",
+        "service_name":"Leuchte ausgefallen"
+    },
+    {
+        "text":"Sehr viel Müll im Grünstreifen",
+        "service_name":"Grünstreifen verschmutzt"
+    },
+    {
+        "text":"Hunde Scheiße am Spielplatz!",
+        "service_name":"Spielplatz verschmutzt"
+    },
+    {
+        "text":"Auf dem Gehweg vor dem Haus Denningerstr. 198 liegt Müll",
+        "service_name":"Geh- und Radweg verschmutzt"
+    },
+    {
+        "text":"Am hinteren Ende des Schaukelmotorrads steht ein spitzer, rostiger Nagel hervor, den ich nicht entfernen konnte.",
+        "service_name":"Spielplatz beschädigt"
+    },
+    {
+        "text":"Da wurde im Wald am Hartmannshofer Bächl ein Sofa und ein Regal entsorgt. Waldhornstr rechts in den Wald abbiegen.",
+        "service_name":"Park verschmutzt"
+    },
+    {
+        "text":"Dieser Mülleimer muss öfters geleert werden da er Mülleimer gut Hundebeutel wie auch Schrebergarten Müll ist",
+        "service_name":"Mülleimer überfüllt"
+    },
+    {
+        "text":"Leuchte über der Kreuzung geht seit längerer Zeit nicht mehr.",
+        "service_name":"Leuchte ausgefallen"
+    },
+    {
+        "text":"Wenig Sand dadurch schwierig für Kinder auf Leiter zu kommen. Beschädigtes Kletternetz Edelstahlseile stehen raus, da Schutzhülle abgetreten ist an mehreren Stellen. Schutztape mittlerweile auch abgelaufen.",
+        "service_name":"Spielplatz beschädigt"
+    },
+    {
+        "text":"Im Grünstreifen des Hauses Nr. 109 liegt Müll. Der ganze Grünstreifen wird leider häufig als Ablagestelle und teilweise Toilette benutzt",
+        "service_name":"Grünstreifen verschmutzt"
+    },
+    {
+        "text":"Die ausgefallene Straßenbeleuchtung befindet an der Kreuzung Forstenrieder Allee \/ Rotenhanstraße stadtauswärts.",
+        "service_name":"Leuchte ausgefallen"
+    },
+    {
+        "text":"Die Grünstreifen entlang der Nußbaumstr. vermüllen immer mehr, es wird immer schlimmer. Kippen liegen unter den Büschen, man sieht sie nicht mehr wenn jetzt wieder alles grün wird, aber sie sind trotzdem da und auch sonstiger Müll liegt hier überall auf den Grünstreifen!",
+        "service_name":"Grünstreifen verschmutzt"
+    },
+    {
+        "text":"Schon wieder ist der Grünstreifen in der Lehrer-Wirth voller Müll",
+        "service_name":"Grünstreifen verschmutzt"
+    },
+    {
+        "text":"Der Müll liegt immer noch an derselben Stelle auf dem Grünstreifen wie vor einer Woche. Bringt den Müll raus.",
+        "service_name":"Grünstreifen verschmutzt"
+    },
+    {
+        "text":"Sehr geehrte Damen und Herren, auf dem Grünstreifen zwischen Kinderkrippengarten und U-Bahn kommt es regelmäßig zu Verkotungen und Unratablagerungen. Ein einfacher Zaun am Zugang könnte hier Abhilfe schaffen. Ich bitte Sie, dies zu prüfen.",
+        "service_name":"Grünstreifen verschmutzt"
+    },
+    {
+        "text":"Gefahr in Verzug: Der zentrale Balken steht nur noch sehr wackelig im Sand, kippt weit wenn auf und ab geschaukelt wird. Leute haben bereits sehr provisorisch versucht zu stabilisieren. Bitte umgehend befestigen!! Wenn der kippt, erschlägt er jemanden. Danke!",
+        "service_name":"Spielplatz beschädigt"
+    },
+    {
+        "text":"Leuchte in der Wohlfartstr. 43 Ecke Haberkernstraße ausgefallen",
+        "service_name":"Leuchte ausgefallen"
+    },
+    {
+        "text":"Müllsäcke im Park",
+        "service_name":"Park verschmutzt"
+    },
+    {
+        "text":"Brett im Steg auf dem Spielplatz durchgebrochen",
+        "service_name":"Spielplatz beschädigt"
+    },
+    {
+        "text":"Treppe der Rutsche kaputt",
+        "service_name":"Spielplatz beschädigt"
+    },
+    {
+        "text":"Im englischen Garten liegt seit mehreren Wochen ein E-Roller im Gebüsch.",
+        "service_name":"Park verschmutzt"
+    },
+    {
+        "text":"Die Grünanlage ist leider stark verschmutzt. Auf den Liegewiesen und entlang der Spazierwege im Park werden Plastiktüten einfach in die Sträucher geworfen. Bitte dringend reinigen",
+        "service_name":"Park verschmutzt"
+    },
+    {
+        "text":"Müllsack von den Obdachlosen neben vollem Mülleimer. Bitte entfernen",
+        "service_name":"Mülleimer überfüllt"
+    },
+    {
+        "text":"Hier liegen immer noch Weihnachtsbäume auf dem Grünstreifen",
+        "service_name":"Grünstreifen verschmutzt"
+    },
+    {
+        "text":"Mehrere Sperrmüllablagerungen am Seitengrün",
+        "service_name":"Grünstreifen verschmutzt"
+    },
+    {
+        "text":"Haltestrick aus Verankerung des Spielgerätes gerissen",
+        "service_name":"Spielplatz beschädigt"
+    },
+    {
+        "text":"Taxistand, Anhalter Platz sowie Grünstreifen in der Umgebung mit Müll verschmutzt! Bitte um regelmäßige Reinigung! Unschönes Stadtbild!",
+        "service_name":"Grünstreifen verschmutzt"
+    },
+    {
+        "text":"Nördlich des Spielplatz angrenzender Grünstreifen sieht aus wie Sau! Ein Wunder, dass auf dieser Müllkippe Pflanzen wachsen sollen. Funfact: Die Stadtgärtner schneiden die Pflanzen, lassen aber die Müllkippe vor Ort? Wer kümmert sich darum? Letztens selber wieder 3 Tüten Müll rausgefischt. #ramadama",
+        "service_name":"Grünstreifen verschmutzt"
+    },
+    {
+        "text":"Südpark Geh-\/Radlweg kurz nach Eni-Tankstelle Lampe kaputt",
+        "service_name":"Leuchte ausgefallen"
+    },
+    {
+        "text":"Mülltüten seit Tagen auf dem Grünstreifen, mittlerweile aufgerissen",
+        "service_name":"Grünstreifen verschmutzt"
+    },
+    {
+        "text":"Müllhalde wegen überfüllter Mülleimer",
+        "service_name":"Mülleimer überfüllt"
+    },
+    {
+        "text":"Grasstreifen voller Müll",
+        "service_name":"Grünstreifen verschmutzt"
+    },
+    {
+        "text":"Leuhte defekt. Keine Mastnummer vorhanden.",
+        "service_name":"Leuchte ausgefallen"
+    },
+    {
+        "text":"Herrenloser Tisch\/ Sperrmüll steht seit min 1 Woche auf dem Gehweg rum.",
+        "service_name":"Geh- und Radweg verschmutzt"
+    },
+    {
+        "text":"Es wird einfach glass am Gehweg gestellt.",
+        "service_name":"Geh- und Radweg verschmutzt"
+    },
+    {
+        "text":"Ecke Holzapfelkreutstraße Mülleimer ist übervoll und liegt teilweise auf dem Boden.",
+        "service_name":"Mülleimer überfüllt"
+    },
+    {
+        "text":"Leuchet über der Straße kaputt, genau vor oben genannter Hausnummer.",
+        "service_name":"Leuchte ausgefallen"
+    },
+    {
+        "text":"Schaukel kaputt",
+        "service_name":"Spielplatz beschädigt"
+    },
+    {
+        "text":"Es steht eine Schreube am Klettergerüst ab",
+        "service_name":"Spielplatz beschädigt"
+    },
+    {
+        "text":"Es liegt schonwieder Plastikmüll auf der Wiese",
+        "service_name":"Grünstreifen verschmutzt"
+    },
+    {
+        "text":"Hallo zusammen, der Sandkasten ist voller Müll. Bitt säubern",
+        "service_name":"Spielplatz verschmutzt"
+    },
+    {
+        "text":"Unrat neben übervollem Mülleimer abgeladen",
+        "service_name":"Mülleimer überfüllt"
+    },
+    {
+        "text":"Müllsäcke wurden am Weg im Park vor einigen Tagen abgelegt.",
+        "service_name":"Park verschmutzt"
+    },
+    {
+        "text":"Altreifen auf dem Grünstreifen",
+        "service_name":"Grünstreifen verschmutzt"
+    },
+    {
+        "text":"Überall im Park befinden ich leere Flaschen und Plastiktüten",
+        "service_name":"Park verschmutzt"
+    },
+    {
+        "text":"Immer noch der Silvestermüll(!!) und zwei Einkaufswagen auf dem Grünstreifen.",
+        "service_name":"Grünstreifen verschmutzt"
+    },
+    {
+        "text":"Am Lieblingsspielplatz meiner Tochter ist die Schaukel kaputt. Bitte reparieren",
+        "service_name":"Spielplatz beschädigt"
+    },
+    {
+        "text":"Holzbalken der Wippe abgebrochen",
+        "service_name":"Spielplatz beschädigt"
+    },
+    {
+        "text":"Viel Müll im Park",
+        "service_name":"Park verschmutzt"
+    },
+    {
+        "text":"In der Parkanlage liegt Müll neben dem Gehweg, darunter alte Kleidung.",
+        "service_name":"Park verschmutzt"
+    },
+    {
+        "text":"Jetzt melde ich zum 3.Mal die Parkverschmutzung! Rund um den Standort wird es immer mehr!",
+        "service_name":"Park verschmutzt"
+    },
+    {
+        "text":"Verschmutzung des Parks - siehe Bild",
+        "service_name":"Park verschmutzt"
+    },
+    {
+        "text":"Müll im park überrall Müll",
+        "service_name":"Park verschmutzt"
+    },
+    {
+        "text":"Osterwaldstraße Straßenleuchte ausgefallen.",
+        "service_name":"Leuchte ausgefallen"
+    },
+    {
+        "text":"Jugendliche haben ihren Müll überall in der Parkanlage verteilt",
+        "service_name":"Park verschmutzt"
+    }
+]
